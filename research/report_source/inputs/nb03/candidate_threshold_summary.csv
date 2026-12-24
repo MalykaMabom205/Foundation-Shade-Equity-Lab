@@ -1,0 +1,4 @@
+delta_e00_cutoff,queries,queries_with_any_candidate,share_with_any,queries_without_candidate,median_candidate_rows,median_candidate_brands
+2,5832,5752,0.9862825788751715,80,35.0,21.0
+5,5832,5832,1.0,0,458.0,75.0
+10,5832,5832,1.0,0,2200.5,93.0

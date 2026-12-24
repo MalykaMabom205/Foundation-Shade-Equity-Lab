@@ -1,0 +1,62 @@
+[
+  {
+    "raw_rows": 625,
+    "raw_columns": 10,
+    "brands": 36,
+    "product_names": 38,
+    "brand_product_pairs": 39,
+    "group_brand_product_units": 39,
+    "sampling_groups": 8,
+    "valid_hex_rows": 625,
+    "invalid_hex_rows": 0,
+    "unique_hex_values": 617,
+    "exact_duplicate_extra_rows": 4,
+    "repeated_hex_extra_rows_within_line": 4,
+    "source_missing_by_column": {
+      "brand": 0,
+      "brand_short": 0,
+      "product": 0,
+      "product_short": 0,
+      "hex": 0,
+      "H": 12,
+      "S": 12,
+      "V": 12,
+      "L": 0,
+      "group": 0
+    }
+  },
+  {
+    "source_rows": 6816,
+    "source_columns": 13,
+    "brands": 107,
+    "product_line_units": 328,
+    "valid_hex_rows": 6816,
+    "invalid_hex_rows": 0,
+    "unique_hex": 6254,
+    "exact_duplicate_extra_rows": 0,
+    "repeated_hex_extra_rows_within_product": 77,
+    "missing_name": 1861,
+    "missing_specific": 1911,
+    "missing_both_identifiers": 0,
+    "description_undertone_word_mentions": 4854,
+    "source_git_blob": "1e3442a2ee20dcf5c9f0ad8c1ef6378e6992704c",
+    "source_sha256": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5",
+    "source_url": "https://github.com/the-pudding/data/tree/master/foundation-names",
+    "snapshot": "2021-01",
+    "source_missing_by_column": {
+      "brand": 0,
+      "product": 0,
+      "url": 0,
+      "description": 0,
+      "imgSrc": 0,
+      "imgAlt": 0,
+      "name": 1861,
+      "specific": 1911,
+      "colorspace": 0,
+      "hex": 0,
+      "hue": 0,
+      "sat": 0,
+      "lightness": 0
+    }
+  }
+]

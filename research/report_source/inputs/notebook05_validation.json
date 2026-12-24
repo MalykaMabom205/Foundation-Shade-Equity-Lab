@@ -1,0 +1,30 @@
+{
+  "colab_saved_outputs": {
+    "matcher_tests_passed": 7,
+    "widget_tests_passed": 3,
+    "streamlit_health_check": "passed",
+    "preview_warning": "Original Streamlit proxy iframe remained blank; replaced with notebook-native forms and static image/table outputs.",
+    "visual_preview_verified": false
+  },
+  "independent_local_tests": {
+    "matcher_tests_passed": 7,
+    "widget_tests_passed": 3
+  },
+  "verified_original_manifest_entries": {
+    "2": 20,
+    "3": 17,
+    "4": 15
+  },
+  "colab_native_preview": {
+    "saved_default_execution_count": 35,
+    "saved_png_and_table": true,
+    "user_confirmed_visible": true,
+    "reference_shade_id": "NT2021-03070",
+    "qualifying_shade_records": 15,
+    "alternative_brands": 10,
+    "returned_candidates": 5,
+    "visual_preview_scope": "Notebook-native Colab dashboard, not a hosted Streamlit website",
+    "independent_preview_test_cases_passed": 6
+  },
+  "public_streamlit_deployment_verified": false
+}

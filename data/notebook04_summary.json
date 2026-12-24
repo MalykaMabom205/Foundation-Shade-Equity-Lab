@@ -1,0 +1,35 @@
+{
+  "source_archive_sha256": "7cf6db77e92e84dcbd434b32296f256651b06991d7421b09aa557817d026c5c6",
+  "embedded_input_sha256": "d66c535f875a9f5773ac9ffbd10195bc8fbe8578b449d748f8b3add62b50d2de",
+  "source_snapshot": 2021,
+  "source_sha256": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5",
+  "queries": 5832,
+  "brands": 99,
+  "product_lines": 250,
+  "primary_endpoint": "five different alternative brands, DE00<=5, abs delta L*<=10",
+  "lower_n": 475,
+  "other_n": 5357,
+  "lower_five_share": 0.991578947368421,
+  "other_five_share": 0.9996266567108456,
+  "lower_any_share": 1.0,
+  "other_any_share": 1.0,
+  "lower_median_brands": 41.0,
+  "other_median_brands": 76.0,
+  "lower_minus_other_five_pp": -0.8047709342424603,
+  "conditional_interval_pp": [
+    -1.6885690033737768,
+    -0.13825579607585411
+  ],
+  "known_label_n": 2526,
+  "seed": 20261222,
+  "bootstrap_replicates": 2000,
+  "bootstrap_scope": "query brand reweighting; candidate catalog fixed; descriptive conditional stability",
+  "thresholds_exploratory": true,
+  "ground_truth_available": false,
+  "notebook03_reconciliation_passed": true,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

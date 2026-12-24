@@ -1,0 +1,22 @@
+{
+  "2018_group_metrics.csv": "a19663d189c62336cfa1d4ea9e24b53ac94f61ef82038b5c8e45b51c9fda7c41",
+  "2018_line_metrics.csv": "2c245ec54165fa8f32e9501aa260ae72b9bdf0bba5835d1e9dd8764d4eae7f22",
+  "2021_core_brand_metrics.csv": "7c3dd1efa564cf18a7ddff1add44de46fb91f7ad8d4d80563fd695964457866e",
+  "2021_line_metrics.csv": "b64e668cc70e413a0dc597eba15af6e0c7674ccbe8e0554956ed37ec07bbd26b",
+  "2021_product_taxonomy_review.csv": "9d19a94975fc3d0705d43182aa2fb255da468645d38a90fd5ee1d069b3c94c29",
+  "2021_shades_with_evidence.csv": "e0c1fc91f9e191ae8c650e515b00c478ac5aab882dcf080eb81ae5a7a3dcddc6",
+  "SOURCE_ATTRIBUTION.txt": "58b1639aeb206572f0af1677b1cc3ddb46352f3089d4253fb0fb9df12dfb6a83",
+  "SOURCE_LICENSE.txt": "a58df16aff6b22eb6883936b6c9499aef4f3e1fee2d33c83eee5a36b8fef5bb6",
+  "cohort_sizes.csv": "21b18c0409a7e0ae29665c0188701da49078716c4492227c17e3c360fc2205f6",
+  "conditional_line_bootstrap.csv": "0e3d270463a97a42f733e1fa2faaf3b573862d1f7ac5eacd941a98f5cdc354e4",
+  "core_depth_undertone_counts.csv": "53ee09007c7d63de0da3742deb876b4fde1dcfd4d3f8c6e5c73c1bbc163a1c31",
+  "core_depth_undertone_shares.csv": "ec75095ccd4df91f1592c4975c92295e206eb156119d2db046c2de97cb775fab",
+  "core_line_rank_correlations.csv": "64f8bf33c42c2b361cd8da219864b804bb0350dea5d478ada4068943986e6585",
+  "depth_by_undertone_evidence.png": "ef469b5161ec6c01e9a7319d242fdbe82a9e9629a7f58bd311044fd8ab7eede6",
+  "large_line_coverage.png": "ca984a93c0962dc7a09d7573fe577fec68ebc45e3e4dd96221fa3451fcb7d929",
+  "notebook02_summary.json": "aeac92aff88ca3acd4e448ae21f8705dfeb3576952b4905a3d8690fa291f369e",
+  "separate_snapshot_depth_distributions.png": "f832b9b9b71299cfc6189613a17c4fe2ea767a0e4bebf847d82297a9fff43116",
+  "shade_count_vs_coverage.png": "224ffb00a297d78251f71ed2f7e0fbd2c77eaef2794f25d7cca2dec089b97fcc",
+  "threshold_scope_sensitivity.csv": "b2315b66885ae612e57c6546c3ecc4a45e5756c8192b68c1b346aeed88b5921d",
+  "undertone_review_template.csv": "957a879f34a181db4ea27b523cface8761775dbdc6ea9509394546ea94603d65"
+}

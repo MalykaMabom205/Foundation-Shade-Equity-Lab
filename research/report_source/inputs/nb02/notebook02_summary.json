@@ -1,0 +1,40 @@
+{
+  "source_2018_rows": 625,
+  "source_2021_rows": 6816,
+  "core_rows": 5832,
+  "core_lines": 250,
+  "core_brands": 99,
+  "core_distinct_colors": 5777,
+  "core_lower_L40_distinct_colors": 469,
+  "core_lower_L40_distinct_color_share": 0.0811840055392072,
+  "core_lower_L40_shade_rows": 475,
+  "core_lines_with_no_lower_L40_color": 107,
+  "core_lines_with_lower_L40_color": 143,
+  "core_lines_with_lower_L40_cool_only": 28,
+  "core_lines_with_lower_L40_cool_inclusive": 33,
+  "core_lower_L40_single_labels": 232,
+  "core_lower_L40_cool_only_rows": 57,
+  "core_lower_L40_cool_any_rows": 70,
+  "core_lower_L40_no_canonical_label_share": 0.4694736842105263,
+  "core_other_no_canonical_label_share": 0.5755086802314728,
+  "source_hashes_sha256": {
+    "2018": "b1e625267e741461d4bfe555e82e9bc6857e1e036aa8f57ea7198bd3203f1783",
+    "2021": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5"
+  },
+  "source_git_blobs": {
+    "2018": "ca3dde6d64fa945423da3e67f9d16f3ab911b087",
+    "2021": "1e3442a2ee20dcf5c9f0ad8c1ef6378e6992704c"
+  },
+  "seed": 20261222,
+  "bootstrap_replicates": 2000,
+  "lightness_threshold": 40,
+  "environment": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "review_status": "independent annotation pending",
+  "cohort_note": "core named foundation title heuristic, no verified physical product type",
+  "interpretation": "historical and descriptive; no demographic or real-world shade-match claims"
+}

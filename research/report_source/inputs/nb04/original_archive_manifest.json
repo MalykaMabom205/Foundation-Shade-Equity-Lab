@@ -1,0 +1,17 @@
+{
+  "query_policy_audit.csv": "42628b7fc5ceede88ee6072047bc9e3987c73781f2edc6afa59b5ae920dd0d1f",
+  "query_catalog_groups.csv": "af157d5a38ce3fe4b2033a3d4b6573a66cc0483032fb632e13be35c9ee195fb2",
+  "group_policy_summary.csv": "1e6ce25bc769c0b091751582803113232613e2444fec2be3f40c56dc5263bbc9",
+  "metadata_availability.csv": "2b90530d760fde56be369e2f536fd3c56df689908dc7c216f149da642046f91a",
+  "paired_policy_effects.csv": "59ad3d4517c8ee12cb9c8f976b65472aed922ad1f36f9200297b7f2192b19dda",
+  "conditional_brand_bootstrap.csv": "f2ea259544ddbc8383fe4e56a3b95578f102907fa258886d2d892416f2c71e97",
+  "threshold_weighting_sensitivity.csv": "cac2ba89710a8e59606f3003c4256943fb5984e8a627e5e2799b311baf62b844",
+  "metric_group_comparison.csv": "e7805603db621e107e6505d20ed9021765e703e446504b6e770b3d440c5ccf90",
+  "notebook04_summary.json": "d1f23900c9298cde8b261db62d6392f4ceb27540f10788d798cdda3122b141ff",
+  "SOURCE_LICENSE.txt": "a58df16aff6b22eb6883936b6c9499aef4f3e1fee2d33c83eee5a36b8fef5bb6",
+  "SOURCE_ATTRIBUTION.txt": "386424aa5b8dce6da70b72eb64e9c4fd9dacb9b649dec0cd88c7156c40fc02d0",
+  "depth_band_availability.png": "8c78b74860755db7c8542713ce6081daf70f03f94107922fba6296997def11af",
+  "paired_undertone_filter.png": "884fe4a62c459515d3a3d9f9120771e57534fe929d35939a4baebc6e14defcab",
+  "conditional_contrasts.png": "d76f88b932d28632721e3500c72f62e252a5fd31439b51228f6a27b7d224a5e8",
+  "threshold_and_option_diversity.png": "3bbd84be437100442341928acd86919c0e8c21c320c0b1db28baf6259441698d"
+}

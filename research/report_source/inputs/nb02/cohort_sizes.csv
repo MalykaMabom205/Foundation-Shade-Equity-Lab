@@ -1,0 +1,5 @@
+cohort,source_rows,brands,product_lines,distinct_line_colors,lower_L40_colors,lower_L40_color_share
+all_2021_listings,6816,107,328,6739,510,0.07567888410743434
+core_named_foundation,5832,99,250,5777,469,0.0811840055392072
+explicit_liquid_fluid,865,30,36,860,73,0.08488372093023255
+selected_2018_lines,625,36,39,621,69,0.1111111111111111

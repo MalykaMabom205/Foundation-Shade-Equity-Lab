@@ -1,0 +1,5 @@
+variant,eligible_rows,rows_within_gate,brands_within_gate,returned,nearest_delta_e00_before_gate,status
+distance_only,88,15,10,5,0.9606701954473436,candidates_returned
+shared_explicit_label,13,3,3,3,3.0939214408437055,fewer_than_requested
+shared_single_label,11,2,2,2,3.0939214408437055,fewer_than_requested
+target_other_brand_example,9,2,1,1,3.0939214408437055,fewer_than_requested

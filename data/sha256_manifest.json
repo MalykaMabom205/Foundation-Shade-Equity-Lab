@@ -1,0 +1,17 @@
+{
+  "SOURCE_ATTRIBUTION.txt": "386424aa5b8dce6da70b72eb64e9c4fd9dacb9b649dec0cd88c7156c40fc02d0",
+  "SOURCE_LICENSE.txt": "a58df16aff6b22eb6883936b6c9499aef4f3e1fee2d33c83eee5a36b8fef5bb6",
+  "app_provenance.json": "c2627b261be556b693bc138a861bd878b73a0b59a45ddf2b0194345a30345777",
+  "audit_regression_fixtures.csv": "235cc0f357335063d47dba5f570c57ff304ad9a34db6944fa390f96537db4b48",
+  "ciede2000_reference_validation.csv": "894549a01da4ad6d4c40d8471d70bdd3aaabb0cbeea2276a6498957453fdeb3b",
+  "conditional_brand_bootstrap.csv": "f2ea259544ddbc8383fe4e56a3b95578f102907fa258886d2d892416f2c71e97",
+  "fixed_example_candidates.csv": "9e224492456100f7131389f2538b2619c20ec0dc04cb59ebd338cb25f4447084",
+  "group_policy_summary.csv": "1e6ce25bc769c0b091751582803113232613e2444fec2be3f40c56dc5263bbc9",
+  "metadata_availability.csv": "2b90530d760fde56be369e2f536fd3c56df689908dc7c216f149da642046f91a",
+  "metric_group_comparison.csv": "e7805603db621e107e6505d20ed9021765e703e446504b6e770b3d440c5ccf90",
+  "notebook03_summary.json": "34abd192cbd104033edc95d69b78396313d03acb4bb7b5f932e61d8bc002dd67",
+  "notebook04_summary.json": "d1f23900c9298cde8b261db62d6392f4ceb27540f10788d798cdda3122b141ff",
+  "paired_policy_effects.csv": "59ad3d4517c8ee12cb9c8f976b65472aed922ad1f36f9200297b7f2192b19dda",
+  "shade_catalog_2021.csv": "da554e1355073d5538a7468124870d875aa89dbd6a9ee6a9b75aa97e333a7e5c",
+  "threshold_weighting_sensitivity.csv": "cac2ba89710a8e59606f3003c4256943fb5984e8a627e5e2799b311baf62b844"
+}

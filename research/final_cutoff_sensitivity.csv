@@ -1,0 +1,4 @@
+L_cut,delta_e_cut,outcome,weighting,lower_n,other_n,lower_share,other_share,delta_pp
+40,2,has_five,shade_row,475,5357,0.68,0.929811461638977,-24.98114616389769
+40,5,has_five,shade_row,475,5357,0.991578947368421,0.9996266567108456,-0.8047709342424603
+40,10,has_five,shade_row,475,5357,1.0,1.0,0.0

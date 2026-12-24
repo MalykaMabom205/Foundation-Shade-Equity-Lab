@@ -1,0 +1,85 @@
+{
+  "source_git_blob": "1e3442a2ee20dcf5c9f0ad8c1ef6378e6992704c",
+  "source_sha256": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5",
+  "source_rows": 6816,
+  "core_query_and_candidate_rows": 5832,
+  "core_brands": 99,
+  "core_product_lines": 250,
+  "CIEDE2000_reference_pairs": 34,
+  "reference_pairs_passed": 34,
+  "reference_max_abs_error": 4.9498977271467126e-05,
+  "reference_max_symmetry_error": 0.0,
+  "benchmark_mode": "every core shade row query; exclude all same normalized brand candidates; no filters except core scope and brand exclusion",
+  "benchmark_top_k": 5,
+  "benchmark_queries": 5832,
+  "metric_summary": [
+    {
+      "metric": "ciede2000",
+      "queries": 5832,
+      "mean_top1_delta_e00": 0.6185561995242864,
+      "median_top1_delta_e00": 0.5196914215156538,
+      "p95_top1_delta_e00": 1.370613674540439,
+      "top1_ID_agreement_with_e00": 1.0,
+      "mean_top5_ID_overlap_with_e00": 1.0
+    },
+    {
+      "metric": "cie76",
+      "queries": 5832,
+      "mean_top1_delta_e00": 0.6669096693182824,
+      "median_top1_delta_e00": 0.5480722551058776,
+      "p95_top1_delta_e00": 1.5301714030239884,
+      "top1_ID_agreement_with_e00": 0.7249657064471879,
+      "mean_top5_ID_overlap_with_e00": 0.737517146776406
+    },
+    {
+      "metric": "rgb",
+      "queries": 5832,
+      "mean_top1_delta_e00": 0.8381483581171613,
+      "median_top1_delta_e00": 0.6793090255331701,
+      "p95_top1_delta_e00": 2.0486326104566683,
+      "top1_ID_agreement_with_e00": 0.4696502057613169,
+      "mean_top5_ID_overlap_with_e00": 0.5316529492455419
+    }
+  ],
+  "threshold_summary": [
+    {
+      "delta_e00_cutoff": 2,
+      "queries": 5832,
+      "queries_with_any_candidate": 5752,
+      "share_with_any": 0.9862825788751715,
+      "queries_without_candidate": 80,
+      "median_candidate_rows": 35.0,
+      "median_candidate_brands": 21.0
+    },
+    {
+      "delta_e00_cutoff": 5,
+      "queries": 5832,
+      "queries_with_any_candidate": 5832,
+      "share_with_any": 1.0,
+      "queries_without_candidate": 0,
+      "median_candidate_rows": 458.0,
+      "median_candidate_brands": 75.0
+    },
+    {
+      "delta_e00_cutoff": 10,
+      "queries": 5832,
+      "queries_with_any_candidate": 5832,
+      "share_with_any": 1.0,
+      "queries_without_candidate": 0,
+      "median_candidate_rows": 2200.5,
+      "median_candidate_brands": 93.0
+    }
+  ],
+  "queries_with_zero_delta_e00_other_brand": 248,
+  "benchmark_runtime_seconds": 20.06946367899991,
+  "formula_source": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/",
+  "assumptions": "assumed sRGB D65, CIEDE2000 kL=kC=kH=1; title scope and explicit labels from Notebook 02, unvalidated",
+  "thresholds_are_exploratory": true,
+  "validated_real_world_match_accuracy": false,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}

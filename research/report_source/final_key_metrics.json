@@ -1,0 +1,23 @@
+{
+  "source_snapshot": 2021,
+  "core_shade_queries": 5832,
+  "brands": 99,
+  "product_lines": 250,
+  "distinct_line_colors": 5777,
+  "lower_L40_distinct_colors": 469,
+  "lower_L40_distinct_share": 0.0811840055392072,
+  "lines_without_L40": 107,
+  "known_label_n": 2526,
+  "reference_pairs_passed": 34,
+  "lower_median_brands": 41.0,
+  "other_median_brands": 76.0,
+  "lower_minus_other_pp_at_5": -0.8047709342424603,
+  "conditional_interval_pp": [
+    -1.6885690033737768,
+    -0.13825579607585411
+  ],
+  "app_automated_tests_passed": 10,
+  "native_preview_scenarios_passed": 6,
+  "colab_native_preview_confirmed": true,
+  "public_deployment_verified": false
+}

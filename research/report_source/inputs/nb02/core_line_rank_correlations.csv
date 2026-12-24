@@ -1,0 +1,6 @@
+metric,n_core_lines,spearman_rho
+L_span,237,0.639324387467363
+occupied_bins,237,0.6052022366827925
+normalized_entropy,237,0.49417262093775555
+share_below_40,237,0.3297182911323362
+max_adjacent_L_gap,237,-0.3843907542963752

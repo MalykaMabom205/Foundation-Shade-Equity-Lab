@@ -1,0 +1,13 @@
+{
+  "snapshot": 2021,
+  "source_archive03_sha256": "7cf6db77e92e84dcbd434b32296f256651b06991d7421b09aa557817d026c5c6",
+  "source_archive04_sha256": "53bb4ad279c2097931dd1215ae1b7bc7e9b6d3ff053f80ca3039984ec4470090",
+  "source_snapshot_sha256": "2b2d72010426010c0d460a42b613ec83ce5e70f535fffe751849f05bd4fb87e5",
+  "core_records": 5832,
+  "core_brands": 99,
+  "core_product_lines": 250,
+  "audit_fixture_queries": 13,
+  "matcher_sha256": "959d9a01b6fe89a9c411ecb4a6115fb842ebc438e570e69191491fb02b67ae28",
+  "scope": "Historical curated named foundation catalog; no consumer outcome.",
+  "notes": "Notebook 03 full catalog preserved, UI uses core only. Notebook 04 aggregated tables provided unchanged; representative fixed regression fixtures projected from Notebook 04 full per-query audit."
+}

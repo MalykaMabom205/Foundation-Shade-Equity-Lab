@@ -1,0 +1,19 @@
+{
+  "SOURCE_ATTRIBUTION.txt": "386424aa5b8dce6da70b72eb64e9c4fd9dacb9b649dec0cd88c7156c40fc02d0",
+  "SOURCE_LICENSE.txt": "a58df16aff6b22eb6883936b6c9499aef4f3e1fee2d33c83eee5a36b8fef5bb6",
+  "candidate_threshold_sensitivity.png": "6d31464794637fc1ebdb2b792c007f01748adf23640730d6e7f54adc908bc57c",
+  "candidate_threshold_summary.csv": "5e6cf0cc79a798919a3410418a4839c40910dc029c7c3caac7dd9ea254e32540",
+  "ciede2000_reference_validation.csv": "894549a01da4ad6d4c40d8471d70bdd3aaabb0cbeea2276a6498957453fdeb3b",
+  "configured_search_diagnostics.json": "a32670959807a51740d8eff6d8cef415d0754870c1150439877005e8279553d7",
+  "configured_search_results.csv": "14cb3f1c7c04c5e5fc7cf38bc77f738d6c049a3e79eb44ff8dbf494899ad0926",
+  "cross_brand_query_benchmark.csv": "aaa95d658b2047df0a1c8fa6dad122476f0a77e615acab30a4bb77ab78134134",
+  "example_constraint_sensitivity.csv": "54ec2155fb36cad8e841d25306484542c645e1e1c945fa7582ff2c87d6040a46",
+  "example_match_swatches.png": "3018658065e37d75e844e88e8d72dafabfef30e2ef7ede6601325793913299cf",
+  "fixed_example_candidates.csv": "9e224492456100f7131389f2538b2619c20ec0dc04cb59ebd338cb25f4447084",
+  "metric_comparison.png": "da04129e756a55cffcae87b25b578ae4f390761f6c315129833db504c5b8a8dd",
+  "metric_per_query.csv": "2ae9240670a94123001851c48220fbfc267ad07964391a896deb5f2c13edb49e",
+  "metric_summary.csv": "5f11411b6c8fbc32424c677ddf59227bab7f33a0c381097854c4a66740232493",
+  "notebook03_summary.json": "34abd192cbd104033edc95d69b78396313d03acb4bb7b5f932e61d8bc002dd67",
+  "shade_catalog_2021.csv": "da554e1355073d5538a7468124870d875aa89dbd6a9ee6a9b75aa97e333a7e5c",
+  "shade_matcher.py": "959d9a01b6fe89a9c411ecb4a6115fb842ebc438e570e69191491fb02b67ae28"
+}
