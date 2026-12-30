@@ -80,6 +80,11 @@ with st.sidebar:
     st.caption("Historical 2021 catalog · The Pudding")
     st.write("5,832 foundation records · 99 brands")
     st.caption("Digital swatches only. Product availability and actual on-skin color are not verified.")
+    st.divider()
+    st.subheader("Beauty research suite")
+    st.markdown("[Makeup Intelligence Lab · Ulta](https://makeup-intelligence-lab.streamlit.app/)")
+    st.markdown("[Sephora Skincare Intelligence](https://beauty-consumer-intelligence-research.streamlit.app/)")
+    st.caption("Independent companion studies; datasets and analytical methods remain separate.")
 
 if page=="Shade Finder":
     hero("Find your shade across brands","Compare a known foundation or custom HEX swatch with historical alternatives using perceptual color distance.")
